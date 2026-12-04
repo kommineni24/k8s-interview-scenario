@@ -1,0 +1,25 @@
+{
+  "title": "DevOps Technical Interview: Production Service Outage",
+  "description": "Investigate and restore an unhealthy production microservice stack.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "intro_background.sh",
+      "foreground": "intro_foreground.sh"
+    },
+    "steps": [
+      {
+        "title": "Restore Checkout Service",
+        "text": "step1/text.md",
+        "background": "step1/background.sh",
+        "verify": "step1/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}

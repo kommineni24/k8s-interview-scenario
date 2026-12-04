@@ -1,0 +1,25 @@
+{
+  "title": "DevOps Technical Interview: Platform Incident (No Hints)",
+  "description": "Investigate and fix a multi-fault incident: node taint, StatefulSet, storage and Service wiring. Hints are disabled.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "intro_background.sh",
+      "foreground": "intro_foreground.sh"
+    },
+    "steps": [
+      {
+        "title": "Restore the Redis and App Stack",
+        "text": "step1/text.md",
+        "background": "step1/background.sh",
+        "verify": "step1/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}
